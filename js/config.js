@@ -2,12 +2,12 @@
 // Firebase-Konsole → Projekteinstellungen → Allgemein → "Meine Apps" → Web-App → SDK-Konfiguration.
 // Solange hier noch "DEIN_API_KEY" steht, läuft die App im Demo-Modus (Daten nur im eigenen Browser).
 export const firebaseConfig = {
-  apiKey: 'DEIN_API_KEY',
-  authDomain: 'DEIN_PROJEKT.firebaseapp.com',
-  projectId: 'DEIN_PROJEKT',
-  storageBucket: 'DEIN_PROJEKT.appspot.com',
-  messagingSenderId: '000000000000',
-  appId: '1:000000000000:web:0000000000000000'
+  apiKey: 'AIzaSyAj7haXukceSt6HVMfI24kg964qMLhcVt0',
+  authDomain: 'collaboration-e3da4.firebaseapp.com',
+  projectId: 'collaboration-e3da4',
+  storageBucket: 'collaboration-e3da4.firebasestorage.app',
+  messagingSenderId: '406412598419',
+  appId: '1:406412598419:web:2f9c10c3e76950f13a4166'
 };
 
 // Name, der auf der Startseite der Lehrkräfte steht.
